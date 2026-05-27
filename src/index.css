@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Zen Maru Gothic', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Lora', serif, 'Georgia', ui-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  
+  /* Natural Tones Color Palette */
+  --color-matsuri-red: #a44a3f;
+  --color-matsuri-red-dark: #5A5A40;
+  --color-matsuri-gold: #8d9972;
+  --color-matsuri-gold-light: #ede9e1;
+  --color-matsuri-paper: #fcfaf7;
+  --color-matsuri-navy: #4a4238;
+  
+  /* Overrides for standard tailwind variables to instantly apply theme throughout */
+  --color-gray-50: #fdfcfb;
+  --color-gray-100: #ede9e1;
+  --color-gray-150: #ede9e1;
+  --color-gray-200: #d6d3cc;
+  --color-gray-500: #8a8171;
+  --color-gray-600: #8a8171;
+  --color-gray-700: #4a4238;
+  --color-gray-800: #4a4238;
+  --color-gray-900: #4a4238;
+
+  --color-red-500: #a44a3f;
+  --color-red-600: #a44a3f;
+  --color-red-700: #a44a3f;
+  --color-red-800: #5A5A40;
+  --color-red-900: #4a4238;
+
+  --color-emerald-100: #f0f2eb;
+  --color-emerald-500: #8d9972;
+  --color-emerald-600: #5A5A40;
+  --color-emerald-800: #4a4238;
+
+  --color-amber-50: #fefdfb;
+  --color-amber-105: #f4f2ec;
+  --color-amber-100: #ede9e1;
+  --color-amber-200: #ede9e1;
+  --color-amber-500: #8d9972;
+  --color-amber-600: #5A5A40;
+  --color-amber-750: #5a5a40;
+  --color-amber-700: #5A5A40;
+  --color-amber-800: #5A5A40;
+  --color-amber-900: #4a4238;
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  background-color: var(--color-matsuri-paper);
+  color: var(--color-matsuri-navy);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbars for a cleaner, polished desktop experience */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

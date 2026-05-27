@@ -1,0 +1,42 @@
+{
+  "orderCounter": 100,
+  "menu": [
+    {
+      "id": "takoyaki",
+      "nameEn": "Special Takoyaki",
+      "nameJa": "秘伝のたこ焼き",
+      "descEn": "Hot octopus-filled balls, crispy outside and creamy inside, topped with special sauce and bonito flakes.",
+      "descJa": "外はカリッと中はお出汁が効いてトロトロ！特製ソースとマヨネーズ、たっぷりのかつお節で仕上げました。",
+      "price": 500,
+      "imageUrl": "default-takoyaki"
+    },
+    {
+      "id": "yakisoba",
+      "nameEn": "Classic Yakisoba",
+      "nameJa": "屋台の極上焼きそば",
+      "descEn": "Savory stir-fried noodles with crisp cabbage, pork slices, and our chef's signature sauce.",
+      "descJa": "お祭りの大定番！豚肉とキャベツがたっぷり入った、甘辛い特製ソースが香ばしい極上ソース焼きそば。",
+      "price": 600,
+      "imageUrl": "default-yakisoba"
+    },
+    {
+      "id": "kakigori",
+      "nameEn": "Fluffy Shaved Ice (Strawberry)",
+      "nameJa": "ふわふわいちごかき氷",
+      "descEn": "Finely shaved fluffy ice drenched in premium strawberry syrup and condensed milk topping.",
+      "descJa": "まるで雪のようにふわふわ食感の氷に、濃厚いちごシロップと甘い練乳を贅沢にダブルがけした一品。",
+      "price": 350,
+      "imageUrl": "default-kakigori"
+    },
+    {
+      "id": "taiyaki",
+      "nameEn": "Crispy Taiyaki (Red Bean)",
+      "nameJa": "焼きたてたい焼き (つぶあん)",
+      "descEn": "Traditional fish-shaped pancake waffle filled with sweet Azuki red bean paste.",
+      "descJa": "頭からしっぽまであんこがぎっしり詰まった、お祭りの食べ歩きにぴったりのあったかたい焼き。",
+      "price": 200,
+      "imageUrl": "default-taiyaki"
+    }
+  ],
+  "orders": []
+}
