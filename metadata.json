@@ -1,6 +1,0 @@
-{
-  "name": "School Festival Ordering App",
-  "description": "A bilingual English/Japanese food ordering and order management kitchen system for a school festival event.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
